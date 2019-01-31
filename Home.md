@@ -46,5 +46,34 @@ Sowing is the most important process in farming. It is a very tiring and time co
 
 https://nevonprojects.com/automatic-seed-sowing-robot/
 
+### COMPONENTS
+1.	Driver circuit
+2.	DC stepper motor
+3.	PIN diagram
+4.	IR sensor
+5.	LCD
+6.	Solenoid valve
+7.	Keypad
+8.	Bearing
+9.	Shaft
+10.	Container
+11.	Funnel 
+12.	Wheels
+13.	Chain
+14.	Sprockets
+15.	Screws
+16.	Mounts
+17.	Supporting frame joints and fixtures
+		
+### DIRECT SOLUTION OF SOWING
+1. Hand sowing : It is a process of casting handful of seed over prepared ground or broadcasting.
+Usually a drag or harrow is employed to incorporate the seed into the soil . hand sowing may be combined with pre sowing in seed trays.
+2. Open field: Open field sowing refers to the form of sowing used historically in the agriculture context whereby fields are prepared generically and left open, before being sown directly with seed. The seed is frequently left uncovered at the surface of the soil before germinating and therefore exposed to the prevailing climate and conditions.
+3. Pre treatment of seed and soil before sowing: before sowing certain seeds first require treatment prior to the sowing process . This treatment may be seed soaking or seed cleaning with cold water.
+
+    
+
+
+
 
 
