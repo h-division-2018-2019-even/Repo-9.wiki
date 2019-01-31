@@ -7,9 +7,6 @@ In this multipurpose seeding machine equipment consists of cylindrical shape con
 
 ![](http://www.robotiik.com/image/cache/catalog/Mechanical%20Project/Automatic-Seed-Sowing-Robot4-700x700.jpg)
 
-### EXISTING PRODUCT
-The product which exist nowadays are the robot which has propose the design and fabrication of a fully automatic seed sowing robot which automates this task.The proposed robot uses four motor for running it in desired direction. It contains a small bracket for pouring seeds. The robot consists of a funnel like arrangement in order to pour seeds into a lower container.   A shaft has been used with gear like bucket teeth to pick up limited quantity of seeds & pour them on the ground in a steady manner  in proper quantity. The front of the robot is fitted with a bent plate that drags on  the soil to make a slot ahead of a the machine before seeds are poured in it. The  back portion of the robot is bitter with a tail like bent rod that is again used to pour soil on seeds sowed thus covering them with soil.
-
 ### EXISTING SOLUTION
 ### THE MACHINES ARE AS FOLLOWS
 ##  1. AUTOMATIC SEED SOWING MACHINE
@@ -44,7 +41,7 @@ Sowing is the most important process in farming. It is a very tiring and time co
 
 https://nevonprojects.com/automatic-seed-sowing-robot/
 
-### ROTARY DIBBLER
+### 5. ROTARY DIBBLER
 The rotary dibbler is a manually operated push type device for dibbling of medium and bold size seeds. It consists of rotating dibbling head with penetrating jaws, covering-cum-transport heel, seed hopper with cell type wooden roller and a handle. Except seed roller, which is made of good quality wood, all the other parts are fabricated from mild steel. The number of jaws varies from five to eight among various designs, depending upon seed to seed distance. For its operation, the hopper is filled with seeds and transport-cum covering wheel is drawn to rear side. The dibbler is then pushed forward in the direction of travel with covering cum transport wheel behind the dibbling head. The jaws penetrate into the soil and automatically drop the seeds. 
 
 ![](http://agroman.in/wp-content/uploads/2016/02/Agroman-Tenglar-Stapler1.jpg)
@@ -54,7 +51,7 @@ The rotary dibbler is a manually operated push type device for dibbling of mediu
 https://aicrp.icar.gov.in/fim/salient-achievements/sowing-and-planting-equipment/
 
 
-### MULTI PURPOSE SEEDING EQIUPMENT
+### 6. MULTI PURPOSE SEEDING EQIUPMENT
 This equipment consists of cylindrical shape container in which the seeds can fill. The capacity of this container is up to 10kgs to 12kgs. The container is attached on the four wheeled carrier assembly. The wheels made up with polymer material, container having a metering plate with easily fasinable with Allen keys, metering plate rotate in container, bottom of the container having a two hole and metering plate has number of holes depend on size of seed. The plate will rotate in container when the bottom holes of container and meter plate hole coincide seeds will flow through pipe to soil. Here the metering plate gets rotating motion by bevel gear assembly and the bevel gears get the motion by rear wheels with the help chain and sprocket assembly. The working principle of this machine is very simple and requires only one man to operate. It is a double row-seeding device suitable for sowing different crops. Seeding is accomplished by just pushing the device in a pre established furrow. The sowing operation is to put the seed in desired depth and seed to seed spacing, when the machine is pushed, with the help of metering plate the seeds are feed in to the ground at correct rate and distance. Here the metering plate rotates in anticlockwise direction and which get a rotating motion with the help of rear wheels connected through chain sprocket, chain and bevel gear assembly. The arrangement made in such a way that we can control the depth of sowing. With the help of this machine the formers can save lot of labor cost. 
 
 ![](http://gyti.techpedia.in/upload/innovation_attach/2015/4425/thumb176020140302_171620.jpg)
@@ -62,7 +59,9 @@ This equipment consists of cylindrical shape container in which the seeds can fi
 (For more information follow the link below )
 http://gyti.techpedia.in/project-detail/manually-operated-multipurpose-seed-sowing-machine/4425
 
-
+### DIY PROJECT
+Sowing is the most important process in farming. It is a very tiring and time consuming process that requires a lot of human effort. Here we propose the design and fabrication of a fully automatic seed sowing robot that automates this task. The proposed robot uses four motors for running it in desired directions. We use a small bracket for pouring seeds. The robot consists of a funnel like arrangement in order to pour seeds into a lower container. There we use a shaft with gear like bucket teeth to pick up limited quantity of seeds and pour them on the ground in a steady manner in proper quantity. The front of the robot can be further fitted with a bent plate that drags on the soil to make a slot ahead of the machine before seeds are poured in it. The back portion of the robot can be fitted with a tail like bent rod that is again used to pour soil on seeds sowed thus covering them with soil. Thus the system completely automated the seed sowing process using a smartly designed mechanical robotic system.
+ 
 ### COMPONENTS
 1.	Driver circuit
 2.	DC stepper motor
