@@ -87,7 +87,21 @@ Usually a drag or harrow is employed to incorporate the seed into the soil . han
 2. Open field: Open field sowing refers to the form of sowing used historically in the agriculture context whereby fields are prepared generically and left open, before being sown directly with seed. The seed is frequently left uncovered at the surface of the soil before germinating and therefore exposed to the prevailing climate and conditions.
 3. Pre treatment of seed and soil before sowing: before sowing certain seeds first require treatment prior to the sowing process . This treatment may be seed soaking or seed cleaning with cold water.
 
-    
+
+## Calculate cost estimation for the existing solution
+ * New wood -100 
+ * Shaft 150 
+ * Bearing-200
+ * C.R. Shred-900
+ * Angle 1000
+ * chain 50 
+ * Chan drive 350 
+ * Hoper 600 
+ * Plugs 200 
+ * labor cost  2500
+ * Pipe 150 
+TOTAL COST :5250
+
 
 
 
