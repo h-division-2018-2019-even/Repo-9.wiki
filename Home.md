@@ -62,24 +62,18 @@ http://gyti.techpedia.in/project-detail/manually-operated-multipurpose-seed-sowi
 ### DIY PROJECT
 Sowing is the most important process in farming. It is a very tiring and time consuming process that requires a lot of human effort. Here we propose the design and fabrication of a fully automatic seed sowing robot that automates this task. The proposed robot uses four motors for running it in desired directions. We use a small bracket for pouring seeds. The robot consists of a funnel like arrangement in order to pour seeds into a lower container. There we use a shaft with gear like bucket teeth to pick up limited quantity of seeds and pour them on the ground in a steady manner in proper quantity. The front of the robot can be further fitted with a bent plate that drags on the soil to make a slot ahead of the machine before seeds are poured in it. The back portion of the robot can be fitted with a tail like bent rod that is again used to pour soil on seeds sowed thus covering them with soil. Thus the system completely automated the seed sowing process using a smartly designed mechanical robotic system.
  
-### COMPONENTS
-1.	Driver circuit
-2.	DC stepper motor
-3.	PIN diagram
-4.	IR sensor
-5.	LCD
-6.	Solenoid valve
-7.	Keypad
-8.	Bearing
-9.	Shaft
-10.	Container
-11.	Funnel 
-12.	Wheels
-13.	Chain
-14.	Sprockets
-15.	Screws
-16.	Mounts
-17.	Supporting frame joints and fixtures
+## COMPONENTS
+### working principle
+1.DC STEPPER MOTOR : Working principle of Stepper Motor.The operation of this motor works on the principle that unlike poles attract each other and like poles repel each other. when the stator windings are excited with a DC supply, it produces magnetic flux and establishes the north and south poles.
+
+2.SHAFT : Mutual induction shaft mechanism is a power generation mechanism basically used by electrostatic  charge excitation mechanism.
+
+3.SPROCKETS: It is distinguished from a gear in that sprockets are never meshed together directly, and differs from a pulley in that sprockets have teeth and pulleys are smooth.....Early automobiles were also largely driven by sprocket and
+chain mechanism, a practice largely copied from bicycles.
+
+4.BEARINGS: Lubrication is often used to reduce friction. In the ball bearing and roller bearing, to prevent sliding friction, rolling elements such as rollers or balls with a circular cross-section are located between the races or journals of the bearing assembly.
+
+5.IR SENSOR: An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings.An IR sensor can measure the heat of an object as well as detects the motion. These types of sensors measures only infrared radiation, rather than emitting it that is called as a passive IR sensor. 
 		
 ### DIRECT SOLUTION OF SOWING
 1. Hand sowing : It is a process of casting handful of seed over prepared ground or broadcasting.
@@ -101,6 +95,9 @@ Usually a drag or harrow is employed to incorporate the seed into the soil . han
  * labor cost  2500
  * Pipe 150 
 TOTAL COST :5250
+
+
+
 
 
 
