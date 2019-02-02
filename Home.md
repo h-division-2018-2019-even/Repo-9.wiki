@@ -73,7 +73,23 @@ chain mechanism, a practice largely copied from bicycles.
 
 4.BEARINGS: Lubrication is often used to reduce friction. In the ball bearing and roller bearing, to prevent sliding friction, rolling elements such as rollers or balls with a circular cross-section are located between the races or journals of the bearing assembly.
 
-5.IR SENSOR: An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings.An IR sensor can measure the heat of an object as well as detects the motion. These types of sensors measures only infrared radiation, rather than emitting it that is called as a passive IR sensor. 
+5.IR SENSOR: An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings.An IR sensor can measure the heat of an object as well as detects the motion. These types of sensors measures only infrared radiation, rather than emitting it that is called as a passive IR sensor.
+
+### COMPONENTS  AND SUB COMPONENTS USED IN SEED SOWING MACHINE
+
+1.DC STEPPER MOTOR 
+2.SHAFT
+3.BEARINGS 
+4.IR SENSOR 
+5.SPROCKETS 
+6.MOUNTS
+7.CONTAINER
+8.FUNNELS
+9.WHEELS
+10.CHAIN
+11.SUPPORTING FRAME
+12.JOINTS & FIXTURES
+13.SCREWS
 		
 ### DIRECT SOLUTION OF SOWING
 1. Hand sowing : It is a process of casting handful of seed over prepared ground or broadcasting.
