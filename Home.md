@@ -64,18 +64,10 @@ Sowing is the most important process in farming. It is a very tiring and time co
 
 ### REFERENCE
 https://www.researchgate.net/publication/318988073_SOLAR_SEED_SOWING_MACHINE
-![](http://www.robotiik.com/image/cache/catalog/Mechanical%20Project/Automatic-Seed-Sowing-Robot4-700x700.jpg)
-![](https://nevonprojects.com/wp-content/uploads/2017/11/seed-sowing-robot.jpg)
 https://gallery.autodesk.com/fusion360/projects/automatic-seed-sowing-machine
-![](https://sc02.alicdn.com/kf/HTB19SKEcljTBKNjSZFwq6AG4XXav/Automatic-seed-sowing-machine.jpg_350x350.jpg)
-https://acadpubl.eu/hub/2018-119-14/articles/2/140.pdf
-![](https://i.ytimg.com/vi/uS_OWQKnTPI/maxresdefault.jpg)
 https://www.academia.edu/31732167/Solar_Operated_Automatic_Seed_Sowing_Machine
-![](https://i.ytimg.com/vi/g3D14xkSmzc/maxresdefault.jpg)
 https://nevonprojects.com/automatic-seed-sowing-robot/
-![](http://agroman.in/wp-content/uploads/2016/02/Agroman-Tenglar-Stapler1.jpg)
 https://aicrp.icar.gov.in/fim/salient-achievements/sowing-and-planting-equipment/
-![](http://gyti.techpedia.in/upload/innovation_attach/2015/4425/thumb176020140302_171620.jpg)
 http://gyti.techpedia.in/project-detail/manually-operated-multipurpose-seed-sowing-machine/4425
  https://hackaday.com/
 //en.m.wikipedia.org/wiki/Precision_and_recall
