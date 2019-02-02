@@ -70,7 +70,7 @@ https://nevonprojects.com/automatic-seed-sowing-robot/
 https://aicrp.icar.gov.in/fim/salient-achievements/sowing-and-planting-equipment/
 http://gyti.techpedia.in/project-detail/manually-operated-multipurpose-seed-sowing-machine/4425
  https://hackaday.com/
-//en.m.wikipedia.org/wiki/Precision_and_recall
+http://en.m.wikipedia.org/wiki/Precision_and_recall
 https://en.m.wikipedia.org/wiki/Sowing
 https://www.researchgate.net/publication/318988073_SOLAR_SEED_SOWING_MACHINE
 
