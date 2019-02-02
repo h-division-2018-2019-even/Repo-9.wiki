@@ -1,9 +1,9 @@
 # SEED SOWING BOT
 # GATHERING PERTINENT
 ## INTRODUCTION
-Agriculture is the backbone of Indian economy. These modern techniques included the use of tractors for ploughing the field production of pesticide invention of tube wells etc. Agro-Technology is the process of applying the technology innovation occurring in daily life & applying that to the agriculture sector which improves the efficiency of the crop produced and also to develop a better mechanical machine to help the agriculture field which reduces the amount and time of work spent on one crop.
+Agriculture is the backbone of Indian economy. These modern techniques included the use of tractors for ploughing the field production of pesticide invention of tube wells etc. Agro-Technology is the process of applying the technology innovation occurring in daily life & applying that to the agriculture sector which improves the efficiency of the crop produced and also to develop a better mechanical machine to help the agriculture field which reduces the amount and time of work spent on one crop.[1]
 
-In this multipurpose seeding machine equipment consists of cylindrical shape container in which the seeds can fill. The container is attached on the four wheeled carrier assembly. It consists of metering plate bevel gear mechanism and two holes at the bottom depending on seed size. The working as plate will rotate in container when the bottom holes of container & meter plate hole coincide seeds will flow through pipe to soil. Here the meeting plate gets rotating motion by bevel gears get the motion by rear wheels, with help chain and sprocket assembly.
+In this multipurpose seeding machine equipment consists of cylindrical shape container in which the seeds can fill. The container is attached on the four wheeled carrier assembly. It consists of metering plate bevel gear mechanism and two holes at the bottom depending on seed size. The working as plate will rotate in container when the bottom holes of container & meter plate hole coincide seeds will flow through pipe to soil. Here the meeting plate gets rotating motion by bevel gears get the motion by rear wheels, with help chain and sprocket assembly.[1]
 
 ![](http://www.robotiik.com/image/cache/catalog/Mechanical%20Project/Automatic-Seed-Sowing-Robot4-700x700.jpg)
 
@@ -61,6 +61,28 @@ http://gyti.techpedia.in/project-detail/manually-operated-multipurpose-seed-sowi
 
 ### DIY PROJECT
 Sowing is the most important process in farming. It is a very tiring and time consuming process that requires a lot of human effort. Here we propose the design and fabrication of a fully automatic seed sowing robot that automates this task. The proposed robot uses four motors for running it in desired directions. We use a small bracket for pouring seeds. The robot consists of a funnel like arrangement in order to pour seeds into a lower container. There we use a shaft with gear like bucket teeth to pick up limited quantity of seeds and pour them on the ground in a steady manner in proper quantity. The front of the robot can be further fitted with a bent plate that drags on the soil to make a slot ahead of the machine before seeds are poured in it. The back portion of the robot can be fitted with a tail like bent rod that is again used to pour soil on seeds sowed thus covering them with soil. Thus the system completely automated the seed sowing process using a smartly designed mechanical robotic system.
+
+### REFERENCE
+https://www.researchgate.net/publication/318988073_SOLAR_SEED_SOWING_MACHINE
+![](http://www.robotiik.com/image/cache/catalog/Mechanical%20Project/Automatic-Seed-Sowing-Robot4-700x700.jpg)
+![](https://nevonprojects.com/wp-content/uploads/2017/11/seed-sowing-robot.jpg)
+https://gallery.autodesk.com/fusion360/projects/automatic-seed-sowing-machine
+![](https://sc02.alicdn.com/kf/HTB19SKEcljTBKNjSZFwq6AG4XXav/Automatic-seed-sowing-machine.jpg_350x350.jpg)
+https://acadpubl.eu/hub/2018-119-14/articles/2/140.pdf
+![](https://i.ytimg.com/vi/uS_OWQKnTPI/maxresdefault.jpg)
+https://www.academia.edu/31732167/Solar_Operated_Automatic_Seed_Sowing_Machine
+![](https://i.ytimg.com/vi/g3D14xkSmzc/maxresdefault.jpg)
+https://nevonprojects.com/automatic-seed-sowing-robot/
+![](http://agroman.in/wp-content/uploads/2016/02/Agroman-Tenglar-Stapler1.jpg)
+https://aicrp.icar.gov.in/fim/salient-achievements/sowing-and-planting-equipment/
+![](http://gyti.techpedia.in/upload/innovation_attach/2015/4425/thumb176020140302_171620.jpg)
+http://gyti.techpedia.in/project-detail/manually-operated-multipurpose-seed-sowing-machine/4425
+ https://hackaday.com/
+//en.m.wikipedia.org/wiki/Precision_and_recall
+https://en.m.wikipedia.org/wiki/Sowing
+https://www.researchgate.net/publication/318988073_SOLAR_SEED_SOWING_MACHINE
+
+
  
 ## MAIN COMPONENTS
 ### working principle
