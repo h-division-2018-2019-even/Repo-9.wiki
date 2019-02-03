@@ -107,7 +107,7 @@ Usually a drag or harrow is employed to incorporate the seed into the soil . han
  * C.R. Shred-900
  * Angle 1000
  * chain 50 
- * Chan drive 350 
+ * Chain drive 350 
  * Hoper 600 
  * Plugs 200 
  * labor cost  2500
