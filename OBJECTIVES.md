@@ -1,3 +1,4 @@
+
 ## PAIRWISE COMPARISON CHART
 Objectives|user friendly|cost efficient|safety|load carrying capacity|score
 -|-|-|-|-
