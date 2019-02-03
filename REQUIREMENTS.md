@@ -17,8 +17,8 @@ sl no. |Questions |answers |category
 9.|What should be the height of the machine?|It should be of 1 feet.|Constraint
 10.|By what means the machine should be charged?|It should be charged by both battery and charger.|Constraint
 11.|In what manner the machine should work?|It should indicate the completion of the seeds.|Function
-12.|
-.|In what way the work of machine is defined?|It should be able to indicate the obstacles in the way.|Function 
+12.|Should the machine change its direction whenever fence or big rocks come in it's way?|Yes|Function
+13.|In what way the work of machine is defined?|It should be able to indicate the obstacles in the way.|Function 
 
 # Requirement table from survey
 observation and from Lit.survey|Requirements
