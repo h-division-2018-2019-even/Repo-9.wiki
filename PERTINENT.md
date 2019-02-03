@@ -106,10 +106,12 @@ chain mechanism, a practice largely copied from bicycles.
 13.SCREWS
 
 ## COMPONENTS CLASSIFIED AS ELECTRONICS AND MECHANICAL
-sl no.|Components used (electronic)|Components used (mechanical)|Working principle identified /meachanism|Links
+sl no.|Components used (electronic)|Components used (mechanical)|Applications|Links
 -|-|-|-|-
-1.|DC stepper motor|Shaft|
-
+1.|DC stepper motor|Shaft|These are used for precise positioning with a motor,such as hard disk drivers, robotics, antennas, telescopes and some toys.|
+2.|IR sensor|wheels|It is used to sense the surrounding objects/Wheels are used to travel distance.|
+3.|batteries|chain|It is used to provide the power to the machine/To connect different parts.| 
+4.|LED|Bearings|It emits the light/It reduces the friction.| 
 		
 ### DIRECT SOLUTION OF SOWING
 1. Hand sowing : It is a process of casting handful of seed over prepared ground or broadcasting.
