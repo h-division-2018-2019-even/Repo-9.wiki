@@ -1,4 +1,4 @@
-# Question and answers table 
+# Question and answer table 
 sl no. |Questions |answers |category
 -|-|-|-
 1.|What kind of machine you want automatic or remote control?|It should be remote control.|Objective
