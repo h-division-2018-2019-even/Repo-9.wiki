@@ -104,7 +104,7 @@ Usually a drag or harrow is employed to incorporate the seed into the soil . han
  * New wood -100 
  * Shaft 150 
  * Bearing-200
- * C.R. Shred-900
+ * C.R. Sheet-900
  * Angle 1000
  * chain 50 
  * Chain drive 350 
