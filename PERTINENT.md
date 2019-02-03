@@ -104,6 +104,12 @@ chain mechanism, a practice largely copied from bicycles.
 11.SUPPORTING FRAME
 12.JOINTS & FIXTURES
 13.SCREWS
+
+## COMPONENTS CLASSIFIED AS ELECTRONICS AND MECHANICAL
+sl no.|Components used (electronic)|Components used (mechanical)|Working principle identified /meachanism|Links
+-|-|-|-|-
+1.|DC stepper motor|Shaft|
+
 		
 ### DIRECT SOLUTION OF SOWING
 1. Hand sowing : It is a process of casting handful of seed over prepared ground or broadcasting.
