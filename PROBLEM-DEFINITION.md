@@ -11,37 +11,36 @@ sl no. |Questions |answers |category
 -|-|-|-
 1.|What kind of machine you want automatic or remote control?|It should be both semi-automatic .|Objective
 2.|How machine should interact with the user?|It should be user friendly.|Objective
-3.|How does the machine help the farmers?|It will reduce the work load of the farmer.|Objective
-4.|How does the machine work?|It should drop the seed in a particular manner in rows or in columns.|Objective
-5.|Does the machine work in all seasons?|Yes it should be able to work in all seasons.|Objective
+3.|How does the machine help the farmers?|It should be able to reduce the work load on the farmers.|Objective
+4.|How does the machine work?|It should drop the seed in a particular manner in rows.|Objective
+5.|Does the machine work in all seasons?|Yes it should be safe to use in all seasons.|Objective
 6.|How many types of seeds should be sown?| Atleast three or four.|Constraint
 7.|What should be the cost of the machine? |It should be below 4,000.|Constraint
 8.|What should be the weight of the machine?|It should be between 2 to 3 kg.|Constraint 
 9.|What should be the width of the machine?|It should be 30-40 cm width.|Constraint
 10.|What should be the height of the machine?|It should be of 1 feet.|Constraint
 11.|What should be the load carrying capacity of the machine?|At one time it should carry 100 grams.|Constraint
-12.|In what manner the machine should work?|It should indicate the completion of the seeds.|Function
-13.|Should the machine change its direction whenever fence or big rocks come in it's way?|Yes|Function
-14.|In what way the work of machine is defined?|It should be able to indicate the obstacles in the way.|Function
-15.|What should be the other features  do you expect to be included like digging, sowing and covering?|yes.|Function  
+12.|How will we come to know the completion of seeds?|It should indicate the completion of the seeds.|Function
+13.|Should the machine change its direction whenever fence or big rocks come in it's way?|Yes it should indicate.|Function
+14.|In what way the work of machine is defined?|It should be able to indicate the obstacles in the way.|Function 
 
 # Requirement table from survey
 observation and from Lit.survey|Requirements
 -|-
-Based on the feature of machine either automatic or remote.|Remote with required features.
-Based on the cost of competing products in the market.|The cost should be less.
+Based on the feature of machine either automatic or remote.|It should be semi-automatic as it should sow the seed automatically and the direction of the machine should be controlled by remote.
+
 The machine should user friendly.|It should be interactive with the user.
-Based on the load carrying capacity. |Atleast it should carry maximum of 100grams of seeds.
+
 
 ## PAIRWISE COMPARISON CHART
-Goals|user friendly|safety|working||score
+Goals|user friendly|safety|working|sustainable|score
 -|-|-|-|-|-
 user friendly|****|1|1|1|3
 safety|0|****|0|1|1
-working|1|0|****|1|
-|0|0|0|****|0
+working|1|0|****|1|2
+sustainable|0|0|0|****|0
 
-Goals can be ranked in order of decreasing value of importance and hence it is user friendly, types of seeds sown,affordable,load capacity
+Goals can be ranked in order of decreasing value of importance and hence it is user friendly,working,safety,sustainable.
 
 
 
@@ -62,7 +61,7 @@ SL NO.|OBJECTIVES
 2. The weight of the machine should be 2-3 kg.
 3. The height of the machine should be up to 1 feet.
 4. The load carrying capacity of the machine should be around 100 grams.
-5.The machine should be able to sow three to four types of seeds.
+5. The machine should be able to sow three to four types of seeds.
 
 
 ## PROBLEM DEFINITION VERSION 1.2
@@ -73,7 +72,7 @@ The cost of the machine should be within 4000/- rupees. The weight of the machin
 * Machine should indicate the completion of the task.
 * Machine should sense and indicate the obstacles it come through.
 * Machine should indicate the completion of seeds.
-* Machine should be fully automatic.
+* Machine should change its direction if it comes through any fence or rocks.
 
 
 ## PROBLEM DEFINITION VERSION 1.3
