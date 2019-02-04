@@ -89,7 +89,7 @@ chain mechanism, a practice largely copied from bicycles.[10]
 sl no.|Components used (electronic)|Components used (mechanical)|Applications
 -|-|-|-
 1.|DC stepper motor|Shaft|These are used for precise positioning with a motor,such as hard disk drivers, robotics, antennas, telescopes and some toys.[15][16]
-2.|IR sensor|wheels|It is used to sense the surrounding objects/Wheels are used to travel distance.[17]
+2.|IR sensor|wheels|It is used to sense the surrounding objects/Wheels are used to travel distance and to small extent level the ground.[17]
 3.|batteries|chain|It is used to provide the power to the machine/To connect different parts.[18] 
 4.|LED|Bearings|It emits the light/It reduces the friction.[19][20] 
 		
