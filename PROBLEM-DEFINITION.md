@@ -11,9 +11,9 @@ sl no. |Questions |answers |category
 -|-|-|-
 1.|What kind of machine you want automatic or remote control?|It should be both semi-automatic .|Objective
 2.|How machine should interact with the user?|It should be user friendly.|Objective
-3.|How does the machine help the farmers?|It reduces man power.|Objective
-4.|How does the machine work?|It should drop the seed in a particular manner in rows.|Objective
-5.|Does the machine work in all seasons?|Yes it should be safe to use in all seasons.|Objective
+3.|How does the machine help the farmers?|It will reduce the work load of the farmer.|Objective
+4.|How does the machine work?|It should drop the seed in a particular manner in rows or in columns.|Objective
+5.|Does the machine work in all seasons?|Yes it should be able to work in all seasons.|Objective
 6.|How many types of seeds should be sown?| Atleast three or four.|Constraint
 7.|What should be the cost of the machine? |It should be below 4,000.|Constraint
 8.|What should be the weight of the machine?|It should be between 2 to 3 kg.|Constraint 
