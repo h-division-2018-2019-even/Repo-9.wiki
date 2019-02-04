@@ -29,14 +29,14 @@ The machine should user friendly.|It should be interactive with the user.
 The load carrying capacity should be maximum.|At-least it should carry 100 grams.
 
 ## PAIRWISE COMPARISON CHART
-Goals|user friendly|cost efficient|safety|load carrying capacity|score
+Goals|user friendly|cost efficient|types of seeds sown|load carrying capacity|score
 -|-|-|-|-|-
 user friendly|****|1|1|1|3
 cost efficient|0|****|0|1|1
-safety|1|0|****|1|2
+types of seeds sown|1|0|****|1|2
 load carrying capacity|0|0|0|****|0
 
-Goals can be ranked in order of decreasing value of importance and hence it is user friendly, safety,affordable,load capacity
+Goals can be ranked in order of decreasing value of importance and hence it is user friendly, types of seeds sown,affordable,load capacity
 
 
 
@@ -45,7 +45,7 @@ SL NO.|OBJECTIVES
 -|-
 01|Machine should be user friendly
 02|Machine must be affordable
-03|Machine must be made safe
+03|Machine should be able to sow 3 or 4 types of seeds
 04|Machine must carry atleast 100gm of seed  
 
 
