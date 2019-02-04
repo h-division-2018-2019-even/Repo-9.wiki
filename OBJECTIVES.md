@@ -2,12 +2,12 @@
 ## PAIRWISE COMPARISON CHART
 Goals|user friendly|cost efficient|safety|load carrying capacity|score
 -|-|-|-|-|-
-user friendly|****|1|1|1|2
+user friendly|****|1|1|1|3
 cost efficient|0|****|0|1|1
-safety|1|0|****|1|3
+safety|1|0|****|1|2
 load carrying capacity|0|0|0|****|0
 
-Goals can be ranked in order of decreasing value of importance and hence it is safety,user friendly,affordable,load capacity
+Goals can be ranked in order of decreasing value of importance and hence it is user friendly, safety,affordable,load capacity
 
 
 
