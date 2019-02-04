@@ -19,7 +19,7 @@ sl no. |Questions |answers |category
 8.|What should be the weight of the machine?|It should be between 2 to 3 kg.|Constraint 
 9.|What should be the width of the machine?|It should be 30-40 cm width.|Constraint
 10.|What should be the height of the machine?|It should be of 1 feet.|Constraint
-11.||What should be the load carrying capacity of the machine?|At one time it should carry 100 grams.|Constraint
+11.|What should be the load carrying capacity of the machine?|At one time it should carry 100 grams.|Constraint
 12.|In what manner the machine should work?|It should indicate the completion of the seeds.|Function
 13.|Should the machine change its direction whenever fence or big rocks come in it's way?|Yes|Function
 14.|In what way the work of machine is defined?|It should be able to indicate the obstacles in the way.|Function
