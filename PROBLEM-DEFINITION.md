@@ -9,7 +9,7 @@ and sow the seeds, in a such a manner that it will drop one seed at a time.
 ## QUESTION AND ANSWER TABLE
 sl no. |Questions |answers |category
 -|-|-|-
-1.|What kind of machine you want automatic or remote control?|It should be remote control.|Objective
+1.|What kind of machine you want automatic or remote control?|It should be both automatic and remote control.|Objective
 2.|Whether the cost of the machine should be less or more?|It should be affordable.|Objective
 3.|How machine should interact with the user?|It should be user friendly.|Objective
 4.|What should be the load carrying capacity of the machine?|At one time it should carry 100 grams.|Objective
