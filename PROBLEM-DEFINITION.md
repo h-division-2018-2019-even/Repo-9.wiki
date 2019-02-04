@@ -22,7 +22,8 @@ sl no. |Questions |answers |category
 11.||What should be the load carrying capacity of the machine?|At one time it should carry 100 grams.|Constraint
 12.|In what manner the machine should work?|It should indicate the completion of the seeds.|Function
 13.|Should the machine change its direction whenever fence or big rocks come in it's way?|Yes|Function
-14.|In what way the work of machine is defined?|It should be able to indicate the obstacles in the way.|Function 
+14.|In what way the work of machine is defined?|It should be able to indicate the obstacles in the way.|Function
+15.|What should be the other features  do you expect to be included like digging, sowing and covering?|yes.|Function  
 
 # Requirement table from survey
 observation and from Lit.survey|Requirements
