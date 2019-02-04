@@ -3,6 +3,9 @@ Because of the demanding need of the farmers towards the problem of agriculture 
 work easier the machine is designed which is capable of moving easily in the fields,
 and sow the seeds, in a such a manner that it will drop one seed at a time.
 
+## CASE STUDY
+###  NEED STATEMENT:"SEED SOWING MACHINE"
+
 ## QUESTION AND ANSWER TABLE
 sl no. |Questions |answers |category
 -|-|-|-
