@@ -26,10 +26,10 @@ sl no. |Questions |answers |category
 # Requirement table from survey
 observation and from Lit.survey|Requirements
 -|-
-Remote control machine should be made.|Remote with required features.
-The should be affordable to the customer.|The cost should be less.
+Based on the feature of machine either automatic or remote.|Remote with required features.
+Based on the cost of competing products in the market.|The cost should be less.
 The machine should user friendly.|It should be interactive with the user.
-The load carrying capacity should be maximum.|At-least it should carry 100 grams.
+Based on the load carrying capacity. |Atleast it should carry maximum of 100grams of seeds.
 
 ## PAIRWISE COMPARISON CHART
 Goals|user friendly|cost efficient|types of seeds sown|load carrying capacity|score
