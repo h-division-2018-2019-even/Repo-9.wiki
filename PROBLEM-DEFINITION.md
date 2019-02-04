@@ -13,8 +13,9 @@ sl no. |Questions |answers |category
 2.|How machine should interact with the user?|It should be user friendly.|Objective
 3.|How does the machine help the farmers?|It should be able to reduce the work load on the farmers.|Objective
 4.|How does the machine work?|It should drop the seed in a particular manner in rows.|Objective
-5.|Does the machine work in all seasons?|Yes it should be safe to use in all seasons.|Objective
-6.|How many types of seeds should be sown?| Atleast three or four.|Constraint
+5.|Do you want  the machine to work in all seasons?|Yes it should be able  to work in all seasons.|Objective
+6.|
+6.|How many types of seeds should be sown?| At-least three or four.|Constraint
 7.|What should be the cost of the machine? |It should be below 4,000.|Constraint
 8.|What should be the weight of the machine?|It should be between 2 to 3 kg.|Constraint 
 9.|What should be the width of the machine?|It should be 30-40 cm width.|Constraint
@@ -22,12 +23,16 @@ sl no. |Questions |answers |category
 11.|What should be the load carrying capacity of the machine?|At one time it should carry 100 grams.|Constraint
 12.|How will we come to know the completion of seeds?|It should indicate the completion of the seeds.|Function
 13.|Should the machine change its direction whenever fence or big rocks come in it's way?|Yes it should indicate.|Function
-14.|In what way the work of machine is defined?|It should be able to indicate the obstacles in the way.|Function 
+14.|In what way the work of machine is defined?|It should be able to indicate the obstacles in the way.|Function
+15.|What other features you want like digging ,sowing and coving ?|Yes.|Function
+
+ 
 
 # Requirement table from survey
 observation and from Lit.survey|Requirements
 -|-
 Based on the feature of machine either automatic or remote.|It should be semi-automatic as it should sow the seed automatically and the direction of the machine should be controlled by remote.
+Based on the safety of the machine|
 
 The machine should user friendly.|It should be interactive with the user.
 
