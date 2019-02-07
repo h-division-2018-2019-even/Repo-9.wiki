@@ -37,13 +37,15 @@ The machine should be user friendly.|It should be interactive with the user.
 
 
 ## PAIRWISE COMPARISON CHART
-Goals|user friendly|portable|sustainable|score
+Goals|user friendly|portable|strength|precise|interactive|score
 -|-|-|-|-
-user friendly|****|1|1|2
-portable|0|****|1|1
-sustainable|0|0|****|0
+user friendly|****|1|1|1|1|4
+portable|0|****|0|0|0
+strength|0|1|****|1|0|2
+precise|0|1|0|****|0|1
+interactive|0|1|1|1|*****|3
 
-Goals can be ranked in order of decreasing value of importance and hence it is user friendly,portable,sustainable.
+Goals can be ranked in order of decreasing value of importance and hence it is user friendly,interactive,strength,precise,portable
 
 
 
@@ -51,12 +53,14 @@ Goals can be ranked in order of decreasing value of importance and hence it is u
 SL NO.|OBJECTIVES
 -|-
 01|Machine should be user friendly
-02|Machine should be sustainable
+02|Machine should be strong enough to use
 03|Machine should be portable
+04|It should be precise
+05|Machine should be interactive with the user
 
 
 ## PROBLEM DEFINITION VERSION 1.1
-   Designing a machine which should be safe,should be interactive with the user,  
+   Designing a machine to sow a seed which is user friendly,interactive,strong enough,accurate and portable  
 
 
 # IDENTIFYING CONSTRAINTS
@@ -65,6 +69,7 @@ SL NO.|OBJECTIVES
 3. The height of the machine should be up to 1 feet.
 4. The load carrying capacity of the machine should be around 100 grams.
 5. The machine should be able to sow three to four types of seeds.
+6. The machine should be of 30-40cm dimension 
 
 
 ## PROBLEM DEFINITION VERSION 1.2
@@ -72,10 +77,12 @@ Design a seed sowing machine in which the wastage of seeds should be less, affor
 The cost of the machine should be within 4000/- rupees. The weight of the machine should not exceed 2-3 kg. The machine will be of 1 feet height. The machine should travel longer distance.Machine should be able to be functional both by battery and charging.
 
 # FUNCTIONS
+* Machine should be able to dig the field, sow a seed and cover it up. 
 * Machine should indicate the completion of the task.
 * Machine should sense and indicate the obstacles it come through.
 * Machine should indicate the completion of seeds.
 * Machine should change its direction if it comes through any fence or rocks.
+* Machine should water the field by sensing the moisture content.
 
 
 ## PROBLEM DEFINITION VERSION 1.3
