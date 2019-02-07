@@ -69,7 +69,7 @@ SL NO.|OBJECTIVES
 3. The height of the machine should be up to 1 feet.
 4. The load carrying capacity of the machine should be around 100 grams.
 5. The machine should be able to sow three to four types of seeds.
-6. The machine should be of 30-40cm dimension 
+6. The machine should be of 30-40cm width. 
 
 
 ## PROBLEM DEFINITION VERSION 1.2
