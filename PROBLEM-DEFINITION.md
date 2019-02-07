@@ -38,9 +38,9 @@ The machine should be user friendly.|It should be interactive with the user.
 
 ## PAIRWISE COMPARISON CHART
 Goals|user friendly|portable|strength|precise|interactive|score
--|-|-|-|-
+-|-|-|-|-|-|-
 user friendly|****|1|1|1|1|4
-portable|0|****|0|0|0
+portable|0|****|0|0|0|0
 strength|0|1|****|1|0|2
 precise|0|1|0|****|0|1
 interactive|0|1|1|1|*****|3
