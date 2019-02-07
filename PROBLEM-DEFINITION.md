@@ -14,7 +14,6 @@ sl no. |Questions |answers |category
 3.|How does the machine help the farmers?|It should be able to reduce the work load on the farmers.|Objective
 4.|How does the machine work?|It should drop the seed in a particular manner in rows.|Objective
 5.|Do you want  the machine to work in all seasons?|Yes it should be able  to work in all seasons.|Objective
-6.|
 6.|How many types of seeds should be sown?| At-least three or four.|Constraint
 7.|What should be the cost of the machine? |It should be below 4,000.|Constraint
 8.|What should be the weight of the machine?|It should be between 2 to 3 kg.|Constraint 
@@ -25,6 +24,7 @@ sl no. |Questions |answers |category
 13.|Should the machine change its direction whenever fence or big rocks come in it's way?|Yes it should indicate.|Function
 14.|In what way the work of machine is defined?|It should be able to indicate the obstacles in the way.|Function
 15.|What other features you want like digging ,sowing and coving ?|Yes.|Function
+16.|Should the machine be able to wet the ground?|yes|Funtion
 
  
 
