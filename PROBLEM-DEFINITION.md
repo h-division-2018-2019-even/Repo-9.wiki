@@ -40,7 +40,7 @@ The machine should user friendly.|It should be interactive with the user.
 Goals|user friendly|portable|sustainable|score
 -|-|-|-|-
 user friendly|****|1|1|2
-portable|1|****|1|2
+portable|0|****|1|1
 sustainable|0|0|****|0
 
 Goals can be ranked in order of decreasing value of importance and hence it is user friendly,portable,sustainable.
