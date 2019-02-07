@@ -32,9 +32,7 @@ sl no. |Questions |answers |category
 observation and from Lit.survey|Requirements
 -|-
 Based on the feature of machine either automatic or remote.|It should be semi-automatic as it should sow the seed automatically and the direction of the machine should be controlled by remote.
-Based on the safety of the machine.|
-Based 
-
+It should be portable.|The bot should be wire less.
 The machine should user friendly.|It should be interactive with the user.
 
 
