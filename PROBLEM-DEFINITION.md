@@ -37,14 +37,13 @@ The machine should user friendly.|It should be interactive with the user.
 
 
 ## PAIRWISE COMPARISON CHART
-Goals|user friendly|safety|working|sustainable|score
--|-|-|-|-|-
-user friendly|****|1|1|1|3
-safety|0|****|0|1|1
-working|1|0|****|1|2
-sustainable|0|0|0|****|0
+Goals|user friendly|portable|sustainable|score
+-|-|-|-|-
+user friendly|****|1|1|2
+portable|1|****|1|2
+sustainable|0|0|****|0
 
-Goals can be ranked in order of decreasing value of importance and hence it is user friendly,working,safety,sustainable.
+Goals can be ranked in order of decreasing value of importance and hence it is user friendly,portable,sustainable.
 
 
 
@@ -52,8 +51,8 @@ Goals can be ranked in order of decreasing value of importance and hence it is u
 SL NO.|OBJECTIVES
 -|-
 01|Machine should be user friendly
-02|Machine should be semi automatic
-03|Machine should be safe to use
+02|Machine should be sustainable
+03|Machine should be portable
 
 
 ## PROBLEM DEFINITION VERSION 1.1
