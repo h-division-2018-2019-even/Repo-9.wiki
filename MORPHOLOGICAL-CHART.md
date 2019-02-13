@@ -39,6 +39,7 @@
 * Through bucket teeth the field is dug.
 * Indication is given to the mobile.
 * Through the wheels the seed is dropped. 
+![](https://user-images.githubusercontent.com/46972670/52719956-b3547000-2fcc-11e9-94de-c7fac6f5f512.jpg)
 
 
 
