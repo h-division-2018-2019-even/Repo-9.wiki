@@ -2,9 +2,39 @@
 ||Method 1|Method 2|Method 3|Method 4
 -|-|-|-|-
 |Movement|Wheels|Chain drive movement|Front two wheel small and back two wheel big|-
-|Seed Sowing method|drilling |digging|double sided digging|-
+|Seed Sowing method|drilling by drill jigs |digging by bucket teeth|double sided digging by bucket teeth|-
 |Indication|light indication|sound|message to mobile of the user|automatic stopping system
 |seed dropping|using funnel|using wheel|using container with hole|-
+
+
+# CONCEPTS
+### CONCEPT 1:
+* The machine is moved with the help of wheels.
+* Through drill jigs the field is drilled.
+* When the task get over or when the container of the seed is empty it will indicate through lights.
+* The is dropped with the help of wheel like structure.
+
+
+### CONCEPT 2:
+* Through chain drive movement the machine is moved.
+* The Field is dug through bucket teeth.
+* Indication of completion of task or the completion of seeds in a container is indicated by sound.
+* Seed is dropped through funnel like container.
+
+
+
+### CONCEPT 3:
+* Machine is moved through two small wheels in the front and two large wheels in back.
+* The field is dug by the both side through bucket teeth.
+* When the seeds get over or by the completion of task the machine is automatically stopped.
+* A hole made on the both side of the container.
+
+
+### CONCEPT 4:
+* Machine is moved through wheels.
+* Through bucket teeth the field is dug.
+* Indication is given to the mobile.
+* Through the wheels the seed is dropped. 
 
 
 
