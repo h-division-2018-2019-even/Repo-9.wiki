@@ -38,7 +38,7 @@
 * When the task get over or when the container of the seed is empty it will indicate through lights.
 * The is dropped with the help of wheel like structure.
 
-![](https://user-images.githubusercontent.com/46972670/52718737-25778580-2fca-11e9-9e95-b02d87855e3e.jpg)
+![](https://user-images.githubusercontent.com/46972670/52737238-d8a7a500-2ff1-11e9-999a-b7bbde2def98.jpg)
 
 
 ### CONCEPT 2:
