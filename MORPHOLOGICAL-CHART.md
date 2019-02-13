@@ -31,6 +31,7 @@
 * The field is dug by the both side through bucket teeth.
 * When the seeds get over or by the completion of task the machine is automatically stopped.
 * A hole made on the both side of the container.
+![](https://user-images.githubusercontent.com/46972670/52719807-5bb60480-2fcc-11e9-8fad-949673adf06a.jpg)
 
 
 ### CONCEPT 4:
