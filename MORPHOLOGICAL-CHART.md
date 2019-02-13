@@ -1,3 +1,8 @@
+# BLACK BOX REPRESENTATION
+
+![](https://user-images.githubusercontent.com/46972670/52721087-e992ef00-2fce-11e9-976f-034b02f1605e.png)
+
+
 # USER INTERACTION-SYSTEM BEHAVIOR TABLE 
 
 ![](https://user-images.githubusercontent.com/46972670/52720832-670a2f80-2fce-11e9-97db-08053a93cf2a.png)
