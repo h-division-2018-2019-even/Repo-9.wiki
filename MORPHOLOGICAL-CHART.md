@@ -1,3 +1,11 @@
+# USER INTERACTION-SYSTEM BEHAVIOR TABLE 
+
+![](https://user-images.githubusercontent.com/46972670/52720832-670a2f80-2fce-11e9-97db-08053a93cf2a.png)
+
+
+
+
+
 # MORPHOLOGICAL CHART
 ||Method 1|Method 2|Method 3|Method 4
 -|-|-|-|-
