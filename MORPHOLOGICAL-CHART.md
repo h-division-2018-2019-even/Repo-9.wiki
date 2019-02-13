@@ -23,6 +23,7 @@
 * Indication of completion of task or the completion of seeds in a container is indicated by sound.
 * Seed is dropped through funnel like container.
 
+![](https://user-images.githubusercontent.com/46972670/52719550-db8f9f00-2fcb-11e9-978d-471f63f3ea32.jpg)
 
 
 ### CONCEPT 3:
