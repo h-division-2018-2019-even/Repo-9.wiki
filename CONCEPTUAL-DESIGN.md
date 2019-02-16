@@ -23,14 +23,18 @@ Commands [Data]|Indication [Data]
 ***
 
 # USER INTERACTION-SYSTEM BEHAVIOR TABLE 
-User interaction|Sub function
+User interaction|System Behavior
 -|-
-1. Start|1. On
-    -|2. Connecting device
-2. Movement of machine|1. Set the command
--|2. Implement the command
--|3. Moving in a right path
-3. 
+1.Start|On. 
+-|Connecting device.
+2.Movement of machine|Set the command.
+-|Implement the command.
+-|Moving in a right path.
+3.Controlling the commands|Digging the soil.
+-|Dropping the seeds.
+-|Covering the soil.
+4.Indication|Completion of task.
+-|Container is empty.
 
 
 
@@ -47,33 +51,36 @@ User interaction|Sub function
 ||Method 1|Method 2|Method 3|Method 4
 -|-|-|-|-
 |Movement|Wheels|Chain drive movement|Front two wheel small and back two wheel big|-
-|Seed Sowing method|drilling by drill jigs |digging by bucket teeth|double sided digging by bucket teeth|-
+|Seed Sowing method|drilling by trench digging |digging by bucket teeth|digging by shovel|-
 |Indication|light indication|sound|message to mobile of the user|automatic stopping system
-|seed dropping|using funnel|using wheel|using container with hole|-
+|seed dropping|using funnel|using wheel|rod with hole|-
+|storage of seed|funnel|rectangular box|trapezium|-
 
 
 # CONCEPTS
 ### CONCEPT 1:
-* The machine is moved with the help of wheels.
-* Through drill jigs the field is drilled.
+* The machine is moved with the help of chain drive.
+* Through trench drill the field is drilled.
 * When the task get over or when the container of the seed is empty it will indicate through lights.
-* The is dropped with the help of wheel like structure.
+* The seed is dropped with the help of rod having a whole which is connected to the wheels.
+* Seed is stored in funnel.
 ![](https://user-images.githubusercontent.com/46972670/52896275-74503580-31eb-11e9-8771-19c8f97222a6.jpg)
 
 
 ### CONCEPT 2:
 * Through chain drive movement the machine is moved.
 * The Field is dug through bucket teeth.
-* Indication of completion of task or the completion of seeds in a container is indicated by sound.
-* Seed is dropped through funnel like container.
-
+* When the seeds get over or by the completion of task the machine is automatically stopped.
+* Seed is dropped through the wheel like structure which carry seeds from container and drop through the empty space.
+* Seed is stored in rectangular container.
 ![](https://user-images.githubusercontent.com/46972670/52896248-e411f080-31ea-11e9-9b7c-836010fd6d78.jpg)
 
 ### CONCEPT 3:
 * Machine is moved through two small wheels in the front and two large wheels in back.
-* The field is dug by the both side through bucket teeth.
-* When the seeds get over or by the completion of task the machine is automatically stopped.
-* A hole made on the both side of the container.
+* The field is dug by the shovel like structure.
+* When the task get over or when the container of the seed is empty it will indicate through sound.
+* A seed is dropped through funnel.
+* Seed is stored in trapezim container.
 ![](https://user-images.githubusercontent.com/46972670/52896320-2556d000-31ec-11e9-9b51-0c3acc3a5582.jpg)
 
 
