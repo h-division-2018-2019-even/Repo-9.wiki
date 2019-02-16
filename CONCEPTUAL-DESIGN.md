@@ -66,7 +66,7 @@ Commands [Data]|Indication [Data]
 * The field is dug by the both side through bucket teeth.
 * When the seeds get over or by the completion of task the machine is automatically stopped.
 * A hole made on the both side of the container.
-![](https://user-images.githubusercontent.com/46972670/52719807-5bb60480-2fcc-11e9-8fad-949673adf06a.jpg)
+![](https://user-images.githubusercontent.com/46972670/52896292-a82b5b00-31eb-11e9-96f1-ac05c12e337a.jpg)
 
 
 ### CONCEPT 4:
