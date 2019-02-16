@@ -50,8 +50,7 @@ Commands [Data]|Indication [Data]
 * Through drill jigs the field is drilled.
 * When the task get over or when the container of the seed is empty it will indicate through lights.
 * The is dropped with the help of wheel like structure.
-
-![](https://user-images.githubusercontent.com/46972670/52737238-d8a7a500-2ff1-11e9-999a-b7bbde2def98.jpg)
+![](https://user-images.githubusercontent.com/46972670/52896275-74503580-31eb-11e9-8771-19c8f97222a6.jpg)
 
 
 ### CONCEPT 2:
