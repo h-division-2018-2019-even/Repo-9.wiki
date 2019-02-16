@@ -1,3 +1,11 @@
+# INPUT AND OUTPUT
+Input|Output
+-|-
+Electrical [Energy]|Light, Sound [Energy]
+Seeds [Material]|Sapling [Material]
+Commands [Data]|Indication [Data]
+
+
 # BLACK BOX REPRESENTATION
 
 
@@ -16,7 +24,7 @@
 
 # USER INTERACTION-SYSTEM BEHAVIOR TABLE 
 
-![](https://user-images.githubusercontent.com/46972670/52720832-670a2f80-2fce-11e9-97db-08053a93cf2a.png)
+
 
 # GLASS BOX REPRESENTATION
 ![](https://user-images.githubusercontent.com/46964279/52771542-01786c00-2feb-11e9-978d-b90c158ca690.png)
