@@ -23,6 +23,14 @@ Commands [Data]|Indication [Data]
 ***
 
 # USER INTERACTION-SYSTEM BEHAVIOR TABLE 
+User interaction|Sub function
+-|-
+1. Start|1. On
+    -|2. Connecting device
+2. Movement of machine|1. Set the command
+-|2. Implement the command
+-|3. Moving in a right path
+3. 
 
 
 
