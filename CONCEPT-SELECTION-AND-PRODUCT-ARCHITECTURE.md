@@ -48,5 +48,25 @@ sl no.|Subsystems
 1|User authentication\user defined
 2|Processing of seeds
 3|User authentication\user defined
+4|Loading seeds
+
+# Interaction details:
+User authentication
+-
+-|Processing of seeds|User defined|Loading seeds
+-|-|-|-
+Energy interaction|-|-|-
+Data material|-|-|-
+Material interaction|-|-|-
+Spatial interaction|-|-|-
+
+User authentication
+-
+-|Processing of seeds|User defined|Loading seeds
+-|-|-|-
+Energy interaction|-|-|-
+Data material|-|-|-
+Material interaction|-|-|-
+Spatial interaction|-|-|-
 
 
