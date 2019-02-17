@@ -43,6 +43,10 @@
 |4|Safety|||
 |4|Precise|||
 
+
+# clustering of the subsystems
+![](https://user-images.githubusercontent.com/46991433/52914346-27548800-32ed-11e9-93cf-fd037b25383c.png)
+
 # Identified list of subsystems
 sl no.|Subsystems
 -|-
