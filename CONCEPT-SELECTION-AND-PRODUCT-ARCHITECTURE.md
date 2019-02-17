@@ -22,21 +22,21 @@
 # Justifications
 |Design no|Objective|Score given|Justification|
 -|-|-|-
-|1|User-friendly|+||
-|1|Strength|0||
-|1|Portable|+||
-|1|Safety|-||
-|1|Precise|++||
-|2|User-friendly|+||
-|2|Strength|++||
-|2|Portable|0||
-|2|Safety|+||
-|2|Precise|0||
-|4|User-friendly|--||
-|4|Strength|0||
-|4|Portable|+||
-|4|Safety|0||
-|4|Precise|-||
+|1|User-friendly|+|More commands are not required for this machine.|
+||Strength|0|both the machines have same strength they can hold same amount of load.|
+||Portable|+|the machine is light compared to the other.|
+||Safety|-|trench drill may cause harm.|
+||Precise|++|as the space for seeds is less one seed will be dropped at a time.|
+|2|User-friendly|+|The machine is automatic so no complexity in handling.|
+||Strength|++|It capacity of withholding load is high.|
+||Portable|0|It is same as handy as the reference machine.|
+||Safety|+|Machine contains bucket teeth like structure which are not so harmful.|
+||Precise|0|No comparison|
+|4|User-friendly|--|Mobile is used to give commands so the users may come across difficulties to handle.|
+||Strength|0|carrying capacity is same so no comparison.|
+||Portable|+|Its light weight so easy to carry.|
+||Safety|0|No harmful parts so safe to use.|
+||Precise|-|Not accurate as the seeds are dropped through wheels.|
 
 
 # clustering of the subsystems
