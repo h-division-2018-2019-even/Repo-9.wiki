@@ -43,4 +43,11 @@
 |4|Safety|||
 |4|Precise|||
 
+# Identified list of subsystems
+sl no.|Subsystems
+-|-
+1|User authentication\user defined
+2|Processing of seeds
+3|User authentication\user defined
+
 
