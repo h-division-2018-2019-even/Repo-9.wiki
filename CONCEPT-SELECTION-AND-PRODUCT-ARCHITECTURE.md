@@ -22,21 +22,21 @@
 # Justifications
 |Design no|Objective|Score given|Justification|
 -|-|-|-
-|1|User-friendly|||
-|1|Strength|||
-|1|Portable|||
-|1|Safety|||
-|1|Precise|||
-|2|User-friendly|||
-|2|Strength|||
-|2|Portable|||
-|2|Safety|||
-|2|Precise|||
-|4|User-friendly|||
-|4|Strength|||
-|4|Portable|||
-|4|Safety|||
-|4|Precise|||
+|1|User-friendly|+||
+|1|Strength|0||
+|1|Portable|+||
+|1|Safety|-||
+|1|Precise|++||
+|2|User-friendly|+||
+|2|Strength|++||
+|2|Portable|0||
+|2|Safety|+||
+|2|Precise|0||
+|4|User-friendly|--||
+|4|Strength|0||
+|4|Portable|+||
+|4|Safety|0||
+|4|Precise|-||
 
 
 # clustering of the subsystems
