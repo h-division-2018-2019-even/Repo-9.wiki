@@ -18,3 +18,29 @@
 |+ Score||18|25||14|
 |- Score||5|0||19|
 |Total||13|25||-5|
+
+# Justifications
+|Design no|Objective|Score given|Justification|
+-|-|-|-
+|1|User-friendly|||
+|1|Strength|||
+|1|Portable|||
+|1|Safety|||
+|1|Precise|||
+|2|User-friendly|||
+|2|Strength|||
+|2|Portable|||
+|2|Safety|||
+|2|Precise|||
+|3|User-friendly|||
+|3|Strength|||
+|3|Portable|||
+|3|Safety|||
+|3|Precise|||
+|4|User-friendly|||
+|4|Strength|||
+|4|Portable|||
+|4|Safety|||
+|4|Precise|||
+
+
