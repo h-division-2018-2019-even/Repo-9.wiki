@@ -51,7 +51,7 @@ User interaction|System Behavior
 ||Method 1|Method 2|Method 3|Method 4
 -|-|-|-|-
 |Movement|Wheels|Chain drive movement|Front two wheel small and back two wheel big|-
-|Seed Sowing method|drilling by trench digging |digging by bucket teeth|digging by shovel|-
+|Seed Sowing method|drilling by trench digging |digging by bucket teeth|digging by shovel|blunt pry bars
 |Indication|light indication|sound|message to mobile of the user|automatic stopping system
 |seed dropping|using funnel|using wheel|rod with hole|-
 |storage of seed|funnel|rectangular box|trapezium|-
@@ -85,9 +85,10 @@ User interaction|System Behavior
 
 
 ### CONCEPT 4:
-* Machine is moved through wheels.
-* Through bucket teeth the field is dug.
+* Machine is moved with two small wheels at front and two big wheels at back.
+* Through blunt pry bars the field is dug.
 * Indication is given to the mobile.
 * Through the wheels the seed is dropped. 
+* Seed is stored in funnel.
+![](https://user-images.githubusercontent.com/46972670/52917898-61864f80-3316-11e9-9625-a1449f8cf849.jpg)
 
-![](https://user-images.githubusercontent.com/46972670/52917835-e6249e00-3315-11e9-90c5-978a1c928248.jpg)
