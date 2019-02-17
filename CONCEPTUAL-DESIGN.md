@@ -89,6 +89,5 @@ User interaction|System Behavior
 * Through bucket teeth the field is dug.
 * Indication is given to the mobile.
 * Through the wheels the seed is dropped. 
-![](https://user-images.githubusercontent.com/46972670/52737401-4358e080-2ff2-11e9-825c-1ec1cd3dbecd.jpg)
 
 
