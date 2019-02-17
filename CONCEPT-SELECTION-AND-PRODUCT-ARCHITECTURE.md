@@ -32,11 +32,6 @@
 |2|Portable|||
 |2|Safety|||
 |2|Precise|||
-|3|User-friendly|||
-|3|Strength|||
-|3|Portable|||
-|3|Safety|||
-|3|Precise|||
 |4|User-friendly|||
 |4|Strength|||
 |4|Portable|||
