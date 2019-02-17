@@ -62,7 +62,8 @@ Spatial interaction|-|-|-
 
 User authentication
 -
--|Processing of seeds|User defined|Loading seeds
+-|User authentication
+|User defined|Loading seeds
 -|-|-|-
 Energy interaction|-|-|-
 Data material|-|-|-
