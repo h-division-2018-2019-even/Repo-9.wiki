@@ -55,6 +55,7 @@ sl no.|Subsystems
 
 # FUNCTIONAL TREE VS COMPONENT HIERARCHY
 ![](https://user-images.githubusercontent.com/46964279/52929683-460d4b80-32fa-11e9-8333-f2cee0ac6fef.png)
+![](https://user-images.githubusercontent.com/46991433/52929955-86a5ad00-336c-11e9-91b9-201035978b4a.png)
 
 # Interaction details:
 User authentication
