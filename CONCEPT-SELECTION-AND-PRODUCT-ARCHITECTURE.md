@@ -38,6 +38,9 @@
 ||Safety|0|No harmful parts so safe to use.|
 ||Precise|-|Not accurate as the seeds are dropped through wheels.|
 
+# SELECTED DESIGN
+
+
 
 # clustering of the subsystems
 ![](https://user-images.githubusercontent.com/46991433/52924536-353cf400-3353-11e9-9d50-b0d9203eb1bc.png)
