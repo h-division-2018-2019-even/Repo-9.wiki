@@ -40,7 +40,7 @@
 
 
 # clustering of the subsystems
-![](https://user-images.githubusercontent.com/46991433/52914346-27548800-32ed-11e9-93cf-fd037b25383c.png)
+![](https://user-images.githubusercontent.com/46991433/52924536-353cf400-3353-11e9-9d50-b0d9203eb1bc.png)
 
 # Identified list of subsystems
 sl no.|Subsystems
