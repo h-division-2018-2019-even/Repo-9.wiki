@@ -39,7 +39,7 @@
 ||Precise|-|Not accurate as the seeds are dropped through wheels.|
 
 # SELECTED DESIGN
-
+![](https://user-images.githubusercontent.com/46972670/52896248-e411f080-31ea-11e9-9b7c-836010fd6d78.jpg)
 
 
 # clustering of the subsystems
