@@ -55,36 +55,36 @@ User authentication
 -
 -|Processing of seeds|User defined|Loading seeds
 -|-|-|-
-Energy interaction|-|-|-
-Data material|-|-|-
-Material interaction|-|-|-
+Energy interaction|Y|Y|N
+Data material|Y|Y|N
+Material interaction|Y|Y|Y
 Spatial interaction|-|-|-
 
 Processing of seeds
 -
 -|User authentication|User defined|Loading seeds
 -|-|-|-
-Energy interaction|-|-|-
-Data material|-|-|-
-Material interaction|-|-|-
+Energy interaction|Y|Y|N
+Data material|Y|N|Y
+Material interaction|Y|Y|Y
 Spatial interaction|-|-|-
 
 User defined
 -
 -|User authentication|Processing of seeds|Loading seeds
 -|-|-|-
-Energy interaction|-|-|-
-Data material|-|-|-
-Material interaction|-|-|-
+Energy interaction|Y|Y|N
+Data material|Y|Y|N
+Material interaction|Y|Y|Y
 Spatial interaction|-|-|-
 
 Loading seeds
 -
 -|User authentication|Processing of seeds|User defined
 -|-|-|-
-Energy interaction|-|-|-
-Data material|-|-|-
-Material interaction|-|-|-
+Energy interaction|Y|Y|N
+Data material|Y|N|Y
+Material interaction|Y|Y|Y
 Spatial interaction|-|-|-
 
 
