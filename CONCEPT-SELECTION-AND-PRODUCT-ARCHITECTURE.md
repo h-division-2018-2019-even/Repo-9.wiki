@@ -53,6 +53,9 @@ sl no.|Subsystems
 3|User authentication\user defined
 4|Loading seeds
 
+# FUNCTIONAL TREE VS COMPONENT HIERARCHY
+![](https://user-images.githubusercontent.com/46964279/52929683-460d4b80-32fa-11e9-8333-f2cee0ac6fef.png)
+
 # Interaction details:
 User authentication
 -
