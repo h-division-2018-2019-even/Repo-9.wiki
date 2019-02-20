@@ -50,11 +50,11 @@ User interaction|System Behavior
 # MORPHOLOGICAL CHART
 ||Method 1|Method 2|Method 3|Method 4
 -|-|-|-|-
-|Movement|Wheels|Chain drive movement|Front two wheel small and back two wheel big|-
+|Movement|Wheels|Chain drive movement|Two big wheels at front|-
 |Seed Sowing method|drilling by trench digging |digging by bucket teeth|digging by shovel|blunt pry bars
 |Indication|light indication|sound|message to mobile of the user|automatic stopping system
 |seed dropping|using funnel|using wheel|rod with hole|-
-|storage of seed|funnel|rectangular box|trapezium|-
+|storage of seed|funnel|rectangular box|trapezium|cylindrical
 
 
 # CONCEPTS
@@ -85,10 +85,9 @@ User interaction|System Behavior
 
 
 ### CONCEPT 4:
-* Machine is moved with two small wheels at front and two big wheels at back.
+* Machine is moved with two big wheels at front.
 * Through blunt pry bars the field is dug.
 * Indication is given to the mobile.
-* Through the wheels the seed is dropped. 
-* Seed is stored in funnel.
-![](https://user-images.githubusercontent.com/46972670/52917898-61864f80-3316-11e9-9625-a1449f8cf849.jpg)
-
+* Through the hole the seed is dropped. 
+* Seed is stored in cylindrical.
+![](https://user-images.githubusercontent.com/46972670/53116240-2d0cd080-356e-11e9-8dd5-8eea84638801.jpg)
