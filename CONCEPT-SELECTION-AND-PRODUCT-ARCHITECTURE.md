@@ -94,7 +94,7 @@ Subsystem-3
 -
 -|Subsystem-1|Subsystem-2
 -|-|-
-Energy interaction|N|Y
+Energy interaction|Y|Y
 Data material|N|Y
 Material interaction|N|Y
 Spatial interaction|N|Y
