@@ -54,7 +54,10 @@ sl no.|Subsystems
 4|Loading seeds
 
 # FUNCTIONAL TREE VS COMPONENT HIERARCHY
+# FUNCTIONAL TREE
 ![](https://user-images.githubusercontent.com/46991433/53153101-63356900-35dd-11e9-8541-2b8700f2e883.png)
+# COMPONENT HIERARCHY
+![](https://user-images.githubusercontent.com/46991433/53153347-12724000-35de-11e9-9b7b-ae63041c5f4c.png)
 
 # Interaction details:
 User authentication
