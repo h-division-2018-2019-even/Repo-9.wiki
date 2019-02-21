@@ -48,9 +48,9 @@
 # Identified list of subsystems
 sl no.|Subsystems
 -|-
-1|Input unit
-2|Storage unit
-3|Sowing unit
+1|Subsystem-1
+2|Subsystem-2
+3|Subsystem-3
 
 
 # FUNCTIONAL TREE VS COMPONENT HIERARCHY
@@ -60,20 +60,20 @@ sl no.|Subsystems
 ![](https://user-images.githubusercontent.com/46991433/53153347-12724000-35de-11e9-9b7b-ae63041c5f4c.png)
 
 # Interaction details:
-Input unit
+Subsystem-1
 -
--|storage unit|sowing unit
+-|Subsystem-2|Subsystem-3
 -|-|-
-Energy interaction|N|Y|
+Energy interaction|Y|Y
 Data material|Y|Y
 Material interaction|N|N
 Spatial interaction|N|N
 
 ### Explanation:
 
-* The battery is turned on by the input signal and the current is drawn by sowing system.
-* The seed storage data is transfered when the input of command is given confirming that seed is stored.
-* The input command for seed sowing transfered when the input of command is triggered.
+* Power is required for sowing seed along with moving the machine.
+* Power is required for indication, notification and covering.
+* Commands are given for sowing and notification.
 
 Storage unit
 -
