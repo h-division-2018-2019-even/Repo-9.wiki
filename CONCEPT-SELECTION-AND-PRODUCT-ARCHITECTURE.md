@@ -90,17 +90,19 @@ Spatial interaction|N|Y
 * Sensors are connected to the container.
 
 
+Subsystem-3
 -
--|Input unit|Storage unit
+-|Subsystem-1|Subsystem-2
 -|-|-
-Energy interaction|N|N
-Data material|Y|N
-Material interaction|Y|N
-Spatial interaction|N|N
+Energy interaction|N|Y
+Data material|N|Y
+Material interaction|N|Y
+Spatial interaction|N|Y
 
 
 ### Explanation
-* To dispense the seed we need the input signal.
-* To dispense the seed data input is given.
+* Power is required for giving sound or indicating light
+* Commands are given for the completion of seeds of container.
+* Sensing material are connected. 
 
 
