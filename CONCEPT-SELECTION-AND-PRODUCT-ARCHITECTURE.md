@@ -85,19 +85,22 @@ Material interaction|N|Y
 Spatial interaction|N|Y
 
 ### Explanation:
-* The signal of the stored seed is passed
-* The seed stored are moved towards dispenser
-* There is a passage for seed towards dispenser from the storage system
+* The signal of the stored seed is passed.
+* The seed stored are moved towards dispenser.
+* There is a passage for seed towards dispenser from the storage system.
 
 Sowing unit
 -
 -|Input unit|Storage unit
 -|-|-
 Energy interaction|N|N
-Data material|N|N
-Material interaction|N|N
+Data material|Y|N
+Material interaction|Y|N
 Spatial interaction|N|N
 
 
+### Explanation
+* To dispense the seed we need the input signal.
+* To dispense the seed data input is given.
 
 
