@@ -75,21 +75,21 @@ Spatial interaction|N|N
 * Power is required for indication, notification and covering.
 * Commands are given for sowing and notification.
 
-Storage unit
+Subsystem-2
 -
--|Input unit|Sowing unit
+-|Subsystem-1|Subsystem-3
 -|-|-
-Energy interaction|N|N
+Energy interaction|Y|Y
 Data material|N|Y
 Material interaction|N|Y
 Spatial interaction|N|Y
 
 ### Explanation:
-* The signal of the stored seed is passed.
-* The seed stored are moved towards dispenser.
-* There is a passage for seed towards dispenser from the storage system.
+* Power is required for sowing seeds and notification.
+* Commands are given when the container is empty.
+* Sensors are connected to the container.
 
-Sowing unit
+
 -
 -|Input unit|Storage unit
 -|-|-
