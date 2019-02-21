@@ -57,7 +57,7 @@ sl no.|Subsystems
 # FUNCTIONAL TREE
 ![](https://user-images.githubusercontent.com/46991433/53153101-63356900-35dd-11e9-8541-2b8700f2e883.png)
 # COMPONENT HIERARCHY
-![](https://user-images.githubusercontent.com/46991433/53153347-12724000-35de-11e9-9b7b-ae63041c5f4c.png)
+![](https://user-images.githubusercontent.com/46991433/53162936-0e045200-35f3-11e9-8000-c85bf1f401c7.png)
 
 # Interaction details:
 Subsystem-1
