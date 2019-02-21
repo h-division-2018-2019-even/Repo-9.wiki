@@ -48,10 +48,10 @@
 # Identified list of subsystems
 sl no.|Subsystems
 -|-
-1|User authentication\user defined
-2|Processing of seeds
-3|User authentication\user defined
-4|Loading seeds
+1|Input unit
+2|Storage unit
+3|Sowing unit
+
 
 # FUNCTIONAL TREE VS COMPONENT HIERARCHY
 # FUNCTIONAL TREE
@@ -60,40 +60,44 @@ sl no.|Subsystems
 ![](https://user-images.githubusercontent.com/46991433/53153347-12724000-35de-11e9-9b7b-ae63041c5f4c.png)
 
 # Interaction details:
-User authentication
+Input unit
 -
--|Processing of seeds|User defined|Loading seeds
--|-|-|-
-Energy interaction|Y|Y|N
-Data material|Y|Y|N
-Material interaction|Y|Y|Y
-Spatial interaction|-|-|-
+-|storage unit|sowing unit
+-|-|-
+Energy interaction|N|Y|
+Data material|Y|Y
+Material interaction|N|N
+Spatial interaction|N|N
 
-Processing of seeds
--
--|User authentication|User defined|Loading seeds
--|-|-|-
-Energy interaction|Y|Y|N
-Data material|Y|N|Y
-Material interaction|Y|Y|Y
-Spatial interaction|-|-|-
+### Explanation:
 
-User defined
--
--|User authentication|Processing of seeds|Loading seeds
--|-|-|-
-Energy interaction|Y|Y|N
-Data material|Y|Y|N
-Material interaction|Y|Y|Y
-Spatial interaction|-|-|-
+* The battery is turned on by the input signal and the current is drawn by sowing system.
+* The seed storage data is transfered when the input of command is given confirming that seed is stored.
+* The input command for seed sowing transfered when the input of command is triggered.
 
-Loading seeds
+Storage unit
 -
--|User authentication|Processing of seeds|User defined
--|-|-|-
-Energy interaction|Y|Y|N
-Data material|Y|N|Y
-Material interaction|Y|Y|Y
-Spatial interaction|-|-|-
+-|Input unit|Sowing unit
+-|-|-
+Energy interaction|N|N
+Data material|N|Y
+Material interaction|N|Y
+Spatial interaction|N|Y
+
+### Explanation:
+* The signal of the stored seed is passed
+* The seed stored are moved towards dispenser
+* There is a passage for seed towards dispenser from the storage system
+
+Sowing unit
+-
+-|Input unit|Storage unit
+-|-|-
+Energy interaction|N|N
+Data material|N|N
+Material interaction|N|N
+Spatial interaction|N|N
+
+
 
 
