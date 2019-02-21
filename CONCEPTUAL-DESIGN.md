@@ -39,7 +39,7 @@ User interaction|System Behavior
 
 
 # GLASS BOX REPRESENTATION
-![](https://user-images.githubusercontent.com/46991433/53153002-19e51980-35dd-11e9-9aee-e7e758f22640.png)
+![](https://user-images.githubusercontent.com/46991433/53162727-a948f780-35f2-11e9-8797-d8834be5ee4b.png)
 
 # FUNCTIONAL TREE
 ![](https://user-images.githubusercontent.com/46991433/53153101-63356900-35dd-11e9-8541-2b8700f2e883.png)
