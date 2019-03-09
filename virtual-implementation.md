@@ -1,3 +1,9 @@
 # BILL OF MATERIALS (BOM)
 Sl. No|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed
 -|-|-|-|-|-
+1|Micro controller|Arduino mega|AT2560|1|-
+2|DC geared Motor|-|12 V, 10 rpm|4|-
+3|Blades|Steel|10 cm long,3 cm wide, 1 cm thick|5|Digging
+4|Movement|Wheels|5 cm radius|4|-
+5|Base|Steel sheet|40 cm length, 30 cm breadth, 5 cm height|1|-
+6|Clamp|Steel sheet|-|4|Hold DC Motor
