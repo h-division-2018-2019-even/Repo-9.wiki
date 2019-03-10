@@ -5,6 +5,7 @@
 ## SUBSYSTEM-1:DIGGING AND MOVEMENT
 ![](https://user-images.githubusercontent.com/46964279/54089166-5924a180-4323-11e9-86c8-d0fa7e09082d.png)
 ## SUBSYSTEM-2:SOWING AND STORAGE
+![](https://user-images.githubusercontent.com/46964279/54089189-8f622100-4323-11e9-9445-9cde1c293884.png)
 
 
 
