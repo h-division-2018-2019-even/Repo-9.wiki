@@ -14,8 +14,8 @@ Sl. No|Part Name|Material with which the part is made up of|Description about pa
 7|Stepper Motor|-|-|-
 8|Breadboard|-|-|-
 9|Wifi module|-|-|-
-10|Container|-|-|-
-11|Seed dropping wheels|-|-|-
+10|Container|Acrylic sheet|-|1|-
+11|Seed drop|Wheels|-|-
 12|relay|-|-|-
 13|DC Motor|-|-|-
 14|Nuts and Bolts|-|-|-
