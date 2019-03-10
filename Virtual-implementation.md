@@ -3,6 +3,8 @@
 
 # CIRCUIT DIAGRAM 
 ## SUBSYSTEM-1:DIGGING AND MOVEMENT
+![]
+
 
 
 
@@ -27,3 +29,4 @@ Sl. No|Part Name|Material with which the part is made up of|Description about pa
 15|Covering|Steel sheet|30 cm wide, 1 cm thick, 10 cm long|1|-
 16|Ultrasonic sensor||for obstacle detection|1|To sense the obstacle if present
 17|IR Sensor|-|5 V, 20 mA|1|To indicate if the container is empty
+18|LED|||5|-
