@@ -1,5 +1,7 @@
 
 # SUBSYSTEM-1:MOVEMENT AND DIGGING
+## 3-D MODEL
+![](https://user-images.githubusercontent.com/46972670/54089660-56609580-4391-11e9-89e1-dea440d0bcfd.JPG)
 ##  BILL OF MATERIALS (BOM)
 Sl. No|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed
 -|-|-|-|-|-
