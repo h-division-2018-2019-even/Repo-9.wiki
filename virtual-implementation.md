@@ -15,7 +15,10 @@ Sl. No|Part Name|Material with which the part is made up of|Description about pa
 8|Breadboard|-|-|-
 9|Wifi module|-|-|-
 10|Container|Acrylic sheet|-|1|-
-11|Seed drop|Wheels|-|-
+11|Seed drop|Wheels|-|5|-
 12|relay|-|-|-
 13|DC Motor|-|-|-
 14|Nuts and Bolts|-|-|-
+15|Covering|Steel sheet|30 cm wide, 1 cm thick, 10 cm long|1|-
+16|Ultrasonic sensor|-|5 V, <15 mA, 40 Hz|1|To sense the obstacle if present
+17|IR Sensor|-|5 V, 20 mA|1|To indicate if the container is empty
