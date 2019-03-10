@@ -14,3 +14,4 @@ Sl. No|Part Name|Material with which the part is made up of|Description about pa
 11|Seed dropping wheels|-|-|-
 12|relay|-|-|-
 13|DC Motor|-|-|-
+14|Nuts and Bolts|-|-|-
