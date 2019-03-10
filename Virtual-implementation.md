@@ -1,5 +1,10 @@
 # FLOW CHART
-![](https://user-images.githubusercontent.com/46964279/54085318-33cf6d80-42fa-11e9-9a4c-49fbea81a3a3.jpg)
+SUBSYSTEM-1:
+![]
+SUBSYSTEM-2:
+![]
+SUBSYSTEM-3:
+![]
 
 # CIRCUIT DIAGRAM 
 ## SUBSYSTEM-1:DIGGING AND MOVEMENT
