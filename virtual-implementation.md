@@ -7,3 +7,10 @@ Sl. No|Part Name|Material with which the part is made up of|Description about pa
 4|Movement|Wheels|5 cm radius|4|-
 5|Base|Steel sheet|40 cm length, 30 cm breadth, 5 cm height|1|-
 6|Clamp|Steel sheet|-|4|Hold DC Motor
+7|Stepper Motor|-|-|-
+8|Breadboard|-|-|-
+9|Wifi module|-|-|-
+10|Container|-|-|-
+11|Seed dropping wheels|-|-|-
+12|relay|-|-|-
+13|DC Motor|-|-|-
