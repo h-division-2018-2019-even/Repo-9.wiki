@@ -36,6 +36,10 @@ Sl. No|Part Name|Material with which the part is made up of|Description about pa
 7|Seed drop Wheels||-|5|-
 8|Relay|-|2 channel relay|1|-
 9|Nuts and Bolts|Steel||10|-
+
+## FLOW CHART
+
+
 ##  CIRCUIT DIAGRAM
 ![](https://user-images.githubusercontent.com/46964279/54089189-8f622100-4323-11e9-9445-9cde1c293884.png)
 # SUBSYSTEM-3:OBSTACLE DETECTION,COVERING,NOTIFICATION
@@ -46,6 +50,10 @@ Sl. No|Part Name|Material with which the part is made up of|Description about pa
 2|Ultrasonic sensor||for obstacle detection|1|To sense the obstacle if present
 3|IR Sensor|-|5 V, 20 mA|1|To indicate if the container is empty
 4|LED|Glass||5|For indication
+
+## FLOW CHART
+![](https://user-images.githubusercontent.com/46964279/54096896-0cfd4f80-436b-11e9-8247-174740a016ec.jpg)
+
 ##  CIRCUIT DIAGRAM
 ![](https://user-images.githubusercontent.com/46964279/54089209-c89a9100-4323-11e9-88f8-e0b8cab3db58.png)
 
