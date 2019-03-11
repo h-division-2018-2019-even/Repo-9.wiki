@@ -26,6 +26,8 @@ Sl. No|Part Name|Material with which the part is made up of|Description about pa
 #  SUBSYSTEM-2:SOWING AND STORAGE
 ## 3D Model
 ![](https://user-images.githubusercontent.com/46964279/54097159-163aec00-436c-11e9-9799-22149f13abc9.jpg)
+![](https://user-images.githubusercontent.com/46964279/54097220-48e4e480-436c-11e9-8aa9-be69c6bd7c7c.jpg)
+
 
 ##  BILL OF MATERIALS (BOM)
 Sl. No|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed
