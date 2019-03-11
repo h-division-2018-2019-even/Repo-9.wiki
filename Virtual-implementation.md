@@ -34,15 +34,15 @@ Sl. No|Part Name|Material with which the part is made up of|Description about pa
 ##  BILL OF MATERIALS (BOM)
 Sl. No|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed
 -|-|-|-|-|-
-1|Stepper Motor||28BYJ48|2|-
-2|Stepper Motor Driver||ULN2003|2|-|
+1|Stepper Motor|-|28BYJ48|2|-
+2|Stepper Motor Driver|-|ULN2003|2|-|
 3|Jumper Wires|Male to Female and Female to Female|20|-|
 4|Breadboard|White plastic|440 points|1|-
-5|Wifi module||ESP8266|1|-
+5|Wifi module|-|ESP8266|1|-
 6|Container|Acrylic sheet|Optical clarity,strong and tough|1|Cutting and bending|-
-7|Seed drop Wheels||-|5|-
+7|Seed drop Wheels|-|-|5|-
 8|Relay|-|2 channel relay|1|-
-9|Nuts and Bolts|Steel||10|-
+9|Nuts and Bolts|Steel|-|10|-
 
 ## FLOW CHART
 ![](https://user-images.githubusercontent.com/46964279/54097106-de33a900-436b-11e9-8bfd-490df86c844b.jpg)
@@ -56,9 +56,9 @@ Sl. No|Part Name|Material with which the part is made up of|Description about pa
 Sl. No|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed
 -|-|-|-|-|-
 1|Covering|Steel sheet|30 cm wide, 1 cm thick, 10 cm long|1|-
-2|Ultrasonic sensor||for obstacle detection|1|To sense the obstacle if present
+2|Ultrasonic sensor|-|for obstacle detection|1|To sense the obstacle if present
 3|IR Sensor|-|5 V, 20 mA|1|To indicate if the container is empty
-4|LED|Glass||5|For indication
+4|LED|Glass|-|5|For indication
 
 ## FLOW CHART
 ![](https://user-images.githubusercontent.com/46964279/54096896-0cfd4f80-436b-11e9-8247-174740a016ec.jpg)
