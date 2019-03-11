@@ -38,7 +38,7 @@ Sl. No|Part Name|Material with which the part is made up of|Description about pa
 9|Nuts and Bolts|Steel||10|-
 
 ## FLOW CHART
-![](https://user-images.githubusercontent.com/46964279/54096998-7ed59900-436b-11e9-8029-7ff0c6d30 6e5.jpg)
+![](https://user-images.githubusercontent.com/46964279/54097106-de33a900-436b-11e9-8bfd-490df86c844b.jpg)
 
 
 
