@@ -27,6 +27,8 @@ Sl. No|Part Name|Material with which the part is made up of|Description about pa
 ## 3D Model
 ![](https://user-images.githubusercontent.com/46964279/54097159-163aec00-436c-11e9-9799-22149f13abc9.jpg)
 ![](https://user-images.githubusercontent.com/46964279/54097220-48e4e480-436c-11e9-8aa9-be69c6bd7c7c.jpg)
+![](https://user-images.githubusercontent.com/46964279/54097242-64e88600-436c-11e9-9d5c-d890e9cc1dc8.jpg)
+
 
 
 ##  BILL OF MATERIALS (BOM)
