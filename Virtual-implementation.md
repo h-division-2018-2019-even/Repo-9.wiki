@@ -66,6 +66,8 @@ Sl. No|Part Name|Material with which the part is made up of|Description about pa
 ##  CIRCUIT DIAGRAM
 ![](https://user-images.githubusercontent.com/46964279/54089209-c89a9100-4323-11e9-88f8-e0b8cab3db58.png)
 
+## FLOW CHART OF ENTIRE SYSTEM
+![](https://user-images.githubusercontent.com/46964279/54297896-bf3c4d80-45dd-11e9-9823-d14855cabff9.png)
 
 
 
