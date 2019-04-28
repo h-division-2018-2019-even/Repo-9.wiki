@@ -28,7 +28,7 @@ Sl. No|Part Name|Material with which the part is made up of|Description about pa
 ![](https://user-images.githubusercontent.com/46964279/54097220-48e4e480-436c-11e9-8aa9-be69c6bd7c7c.jpg)
 ![](https://user-images.githubusercontent.com/46964279/54097242-64e88600-436c-11e9-9d5c-d890e9cc1dc8.jpg)
 ![](https://user-images.githubusercontent.com/46972670/56866143-9fc57c80-69f3-11e9-8c5c-e80a3cedb29b.JPG)
-
+![](https://user-images.githubusercontent.com/46972670/56866220-693c3180-69f4-11e9-8148-54e0648c68c7.JPG)
 
 ##  BILL OF MATERIALS (BOM)
 Sl. No|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed
