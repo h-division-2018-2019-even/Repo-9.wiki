@@ -10,3 +10,6 @@ The material interaction in case of covering is that the sheet metal is interact
 * Data interaction:The coverer needs no data involvement.But for the obstacle detection data is provided to the ultrasonic sensor from the code in Arduino IDE and commands of MIT Inventor app.
 From these two inputs it stops whenever it comes across any obstacle.
 * Energy interaction:so with the help of 12 V battery power is supplied to two 60 rpm DC motors and 9V supply from battery is given to Arduino.
+
+##photo of subsystem:
+![](https://user-images.githubusercontent.com/46964279/56867486-9825b980-699a-11e9-9f1e-c2305cee1b6f.jpg)
