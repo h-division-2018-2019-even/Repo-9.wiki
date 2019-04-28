@@ -11,3 +11,4 @@ And we are connecting with 2 channel relay and integrating it with Arduino mega 
 *  Material Interaction:Components and Base structure Acrylic sheet, Arduino Mega 2560,2 channel relay(2),2 DC motors(60 rpm), jumper wires for connection,bread board, Bluetooth module, L channel,L clamps(3).
 * Data interaction:Program uploaded on Arduino IDE and app created using MIT Inventor app through which commands can be given to move forward,backward,left,right and stop.
 * Energy interaction:12 V battery gives the power supply to the motors, and 5V supply from laptop/adapter/power bank is given to Arduino.
+The bot can be stopped at any point as we can control the movement of the bot through the app.
