@@ -1,6 +1,8 @@
 # Name of the subsystem:Movement and Digging
 
 # Fabrication Details:
-## Base:For the base of the bot we have selected acrylic sheet as it is light weight and stronger.it is also sustainable and can withstand the weight up to good level i.e it ca handle the weight of heavy components.As it is light weight it does not disturb the function of the bot in any manner.And it is supported by the metal channels.For the movement of the bot we have used 2 DC motor connected to 2 wheels and 2 dummy shafts connected to other 2 wheels.
+## Base:
+For the base of the bot we have selected acrylic sheet as it is light weight and stronger.it is also sustainable and can withstand the weight up to good level i.e it ca handle the weight of heavy components.As it is light weight it does not disturb the function of the bot in any manner.And it is supported by the metal channels.For the movement of the bot we have used 2 DC motor of 60 rpm connected to 2 wheels and 2 dummy shafts connected to other 2 wheels.
 
 In case of digging of the soil we have used 3 allumininum L clamps. The 3 alluminium L clamps are attached to the bot by the L channel. Firstly the L channel is attached to the bot by the help of nuts and bolts and on that L channel we have attached 3 L clamps.The reason to use L clamps for digging is that they are tough so they can dig the soil easily and are sharp at the tip.
+And we are connecting with 2 channel relay and integrating it with Arduino mega 2560 for movement.
