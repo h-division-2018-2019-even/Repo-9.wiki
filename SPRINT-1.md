@@ -16,3 +16,143 @@ The bot can be stopped at any point as we can control the movement of the bot th
 ## photo of subsystem
 ![](https://user-images.githubusercontent.com/46964279/56867423-dd95b700-6999-11e9-881e-dcb22787225d.jpg)
 
+
+
+
+void setup()
+
+{
+
+  pinMode(6,OUTPUT);//RIGHT
+
+  pinMode(7,OUTPUT);
+
+  pinMode(8 ,OUTPUT);//LEFT
+
+  pinMode(9,OUTPUT);
+
+  
+  
+  Serial.begin(9600);
+
+}
+
+ 
+
+void loop()
+
+{
+    char data=Serial.read();
+
+  switch(data)
+
+    {
+
+      case '1': 
+                if(getdistance()>20)
+                backward();
+                break;
+      case '2':
+              if(getdistance()>20)
+              forward();
+              break;
+      case '3':
+              if(getdistance()>20)
+              right();
+              break;
+      case '4':
+              if(getdistance()>20)
+              left();
+              break;
+     
+    }
+}
+
+void forward()
+
+{
+  Serial.print("MOVE FORWARD");
+  digitalWrite(6,HIGH);//RIGHT
+
+  digitalWrite(7,LOW);
+
+  digitalWrite(8,LOW);//LEFT
+
+  digitalWrite(9,HIGH);
+
+  delay(500);
+
+  digitalWrite(6,HIGH);
+
+  digitalWrite(7,HIGH);
+
+  digitalWrite(8,HIGH);
+
+  digitalWrite(9,HIGH);
+
+}
+
+void backward()
+
+{
+
+  digitalWrite(6,LOW);//RIGHT
+
+  digitalWrite(7,HIGH);
+
+  digitalWrite(8,HIGH);//LEFT
+
+  digitalWrite(9,LOW);
+
+  delay(500);
+
+  digitalWrite(6,HIGH);
+
+  digitalWrite(7,HIGH);
+
+  digitalWrite(8,HIGH);
+
+  digitalWrite(9,HIGH);
+
+}
+
+void right()
+
+{
+
+  digitalWrite(6,HIGH);//RIGHT
+
+  digitalWrite(7,HIGH);
+
+  digitalWrite(8,HIGH);//LEFT
+
+  digitalWrite(9,LOW);
+
+  delay(500);
+
+  digitalWrite(8,HIGH);
+
+  digitalWrite(9,HIGH);
+
+}
+
+void left()
+
+{
+
+  digitalWrite(6,LOW);//RIGHT
+
+  digitalWrite(7,HIGH);
+
+  digitalWrite(8,HIGH);//LEFT
+
+  digitalWrite(9,HIGH);
+
+  delay(500);
+
+  digitalWrite(6,HIGH);
+
+  digitalWrite(7,HIGH);
+
+}
+
